@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+kaggle.json
+data/raw/diabetes.csv
+data/raw/*.zip
+models/diabetes_model.pkl
