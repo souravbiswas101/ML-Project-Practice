@@ -1,0 +1,13 @@
+OrderID,Date,Region,SalesPerson,Product,Category,Quantity,UnitPrice,Discount,TotalSales,PaymentMethod
+1001,2026-01-03,Dhaka,Rahim,Laptop,Electronics,2,65000,0.05,123500,Card
+1002,2026-01-05,Chattogram,Karim,Mouse,Accessories,10,550,0.0,5500,Cash
+1003,2026-01-07,Sylhet,Sadia,Keyboard,Accessories,5,1200,0.1,5400,bKash
+1004,2026-01-10,Dhaka,Nadia,Monitor,Electronics,3,18000,0.08,49680,Card
+1005,2026-01-12,Rajshahi,Rafi,Printer,Office,1,22000,0.0,22000,Bank
+1006,2026-01-15,Khulna,Rahim,Chair,Furniture,4,3500,0.05,13300,Cash
+1007,2026-01-18,Barishal,Karim,Desk,Furniture,2,8000,0.0,16000,Bank
+1008,2026-01-20,Dhaka,Sadia,Laptop,Electronics,1,65000,0.03,63050,Card
+1009,2026-01-22,Sylhet,Nadia,Headphone,Accessories,6,1500,0.1,8100,bKash
+1010,2026-01-25,Chattogram,Rafi,Scanner,Office,2,9500,0.05,18050,Cash
+1011,2026-01-27,Rajshahi,Rahim,Monitor,Electronics,2,18000,0.0,36000,Card
+1012,2026-01-30,Khulna,Karim,Mouse,Accessories,15,550,0.05,7837.5,bKash
